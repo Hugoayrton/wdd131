@@ -1,0 +1,110 @@
+:root {
+    --primary-color: #24592E;
+    --bg-color: #F5F7F2;
+    --accent-color: #D97706;
+    --text-color: #1E241F;
+    --heading-font: 'Chakra Petch', sans-serif;
+    --body-font: 'Source Sans 3', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+header, footer {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    padding: 1.5rem 2rem;
+    text-align: center;
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    font-size: 1.85rem;
+}
+
+.subtitle {
+    margin-top: 0.25rem;
+    opacity: 0.95;
+}
+
+main {
+    max-width: 920px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--accent-color);
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding-bottom: 0.25rem;
+}
+
+ul {
+    margin-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-card {
+    background: #FFFFFF;
+    border: 1px solid #D5DDD3;
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+.swatch {
+    height: 60px;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.swatch.primary { background-color: var(--primary-color); }
+.swatch.background { background-color: var(--bg-color); border: 1px solid #C5CFC3; }
+.swatch.accent { background-color: var(--accent-color); }
+.swatch.text { background-color: var(--text-color); }
+
+.wireframes-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.wireframes-container img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #C5CFC3;
+    border-radius: 4px;
+}
+
+@media (max-width: 650px) {
+    .wireframes-container {
+        grid-template-columns: 1fr;
+    }
+}
